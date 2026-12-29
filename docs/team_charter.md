@@ -16,7 +16,7 @@
 - We reply within (24 hours).
 
 ## Meetings
-- We meet 28/12/2026 at online.
+- We meet online every Friday at 9 pm
 - If someone cannot come, they tell the group (one day) before.
 
 ## Decisions
