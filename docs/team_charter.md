@@ -12,11 +12,10 @@
 | Syed Fikri Syaddad bin Syed Izwan Shariman | Documents, checks, notebook 04, Q3 | Hilmi Haikal bin Hasan |
 
 ## Communication
-- We use (WhatsApp group).
-- We reply within (24 hours).
+We use (WhatsApp group), We reply within (24 hours) and (one day).
 
 ## Meetings
-- We meet online every Friday at 9 pm
+- Every Friday at 9 pm
 - If someone cannot come, they tell the group (one day) before.
 
 ## Decisions
@@ -32,7 +31,7 @@ We use GitHub commits and docs/contribution_log.md. Each member updates the log 
 4. If it is still not solved, the leader tells the lecturer before the deadline.
 
 ## If a member misses work many times
-remind them.
+We remind them first. If it happens again, the leader tells the lecturer.
 
 ## Agreed by
 | Member | Typed name | Date |
