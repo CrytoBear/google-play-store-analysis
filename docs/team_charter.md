@@ -2,14 +2,14 @@
 
 **Group:** Play Store Analysts
 
-**Date agreed:** (date)
+**Date agreed:** 1/1/2027
 
 ## Members and roles
-| Member | Role | Backup person |
+| Member | Role | 
 |---|---|---|
-| Hilmi Haikal bin Hasan | Leader, GitHub, notebook 01, Q1 | (name) |
-| Noor Fatin Aqilah binti Amat Roslan | Cleaning, notebook 02, Q2 | (name) |
-| Syed Fikri Syaddad bin Syed Izwan Shariman | Documents, checks, notebook 04, Q3 | (name) |
+| Hilmi Haikal bin Hasan | Leader, GitHub, notebook 01, Q1 | 
+| Noor Fatin Aqilah binti Amat Roslan | Cleaning, notebook 02, Q2 | 
+| Syed Fikri Syaddad bin Syed Izwan Shariman | Documents, checks, notebook 04, Q3 | 
 
 ## Communication
 - We use (WhatsApp group).
@@ -37,6 +37,6 @@ We use GitHub commits and docs/contribution_log.md. Each member updates the log 
 ## Agreed by
 | Member | Typed name | Date |
 |---|---|---|
-| 1 | (each member types their own name) | |
-| 2 | | |
-| 3 | | |
+| 1 | HILMI HAIKAL BIN HASAN | 30/12/2026 |
+| 2 | NOOR FATIN AQILAH BINTI AMAT ROSLAN | 30/12/2026 |
+| 3 | SYED FIKRI SYADDAD BIN SYED IZWAN SHARIMAN | 30/12/26 |
