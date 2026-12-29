@@ -18,7 +18,7 @@ We studied 9,659 apps from the Google Play Store. We wanted to know what kind of
 ## Data
 - **Source:** Google Play Store Apps by Lavanya Gupta, https://www.kaggle.com/datasets/lava18/google-play-store-apps
 - **Licence:** Creative Commons Attribution 3.0 (CC BY 3.0)
-- **Retrieved:** (date you downloaded it)
+- **Retrieved:** 29 December 2026
 - **Size:** 10,841 rows and 13 columns before cleaning, 9,659 apps after cleaning
 - **Changes:** we removed duplicates and one broken row, changed text to numbers and added new columns
 
