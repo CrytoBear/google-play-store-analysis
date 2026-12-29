@@ -1,9 +1,10 @@
 # Data Dictionary
+
 **File:** data/processed/apps_clean.csv (9,659 apps, 16 columns)
+
 | Column | Type | Meaning | Unit or values | Missing % |
 |---|---|---|---|---|
 | App | Text | Name of the app | - | 0 |
-Page 5 of 7
 | Category | Category | Group of the app | 33 categories | 0 |
 | Rating | Number | Average user rating | 1 to 5 | 15.15 |
 | Reviews | Number | Number of user reviews | Count | 0 |
