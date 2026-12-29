@@ -6,6 +6,7 @@
 
 ## Members and roles
 | Member | Role | 
+|---|---|
 | Hilmi Haikal bin Hasan | Leader, GitHub, notebook 01, Q1 | 
 | Noor Fatin Aqilah binti Amat Roslan | Cleaning, notebook 02, Q2 | 
 | Syed Fikri Syaddad bin Syed Izwan Shariman | Documents, checks, notebook 04, Q3 | 
