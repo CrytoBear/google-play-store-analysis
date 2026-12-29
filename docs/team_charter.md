@@ -16,7 +16,7 @@
 - We reply within (24 hours).
 
 ## Meetings
-- We meet (day and time) at (place or online).
+- We meet 28/12/2026 at online.
 - If someone cannot come, they tell the group (one day) before.
 
 ## Decisions
@@ -32,7 +32,7 @@ We use GitHub commits and docs/contribution_log.md. Each member updates the log 
 4. If it is still not solved, the leader tells the lecturer before the deadline.
 
 ## If a member misses work many times
-(Write what your group agrees will happen.)
+remind them.
 
 ## Agreed by
 | Member | Typed name | Date |
