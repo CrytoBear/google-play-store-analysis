@@ -64,6 +64,6 @@ We confirm that the dataset is publicly available on Kaggle, that we will follow
 
 | Member | Typed name | Date |
 |---|---|---|
-| 1 | (each member types their own name) | |
-| 2 | | |
-| 3 | | |
+| 1 | Hilmi Haikal bin Hasan | 3/1/2027 |
+| 2 | Noor Fatin Aqilah binti Amat Roslan | 3/1/2027 |
+| 3 | Syed Fikri Syaddad bin Syed Izwan Shariman | 3/1/2027 |
