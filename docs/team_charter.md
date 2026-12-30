@@ -12,11 +12,12 @@
 | Syed Fikri Syaddad bin Syed Izwan Shariman | Documents, checks, notebook 04, Q3 | Hilmi Haikal bin Hasan |
 
 ## Communication
-We use (WhatsApp group), We reply within (24 hours) and (one day).
+- We use a WhatsApp group.
+- We reply within 24 hours.
 
 ## Meetings
-- Every Friday at 9 pm
-- If someone cannot come, they tell the group (one day) before.
+- We meet online every Friday at 9 pm.
+- If someone cannot come, they tell the group one day before.
 
 ## Decisions
 We discuss first, then vote. The choice with the most votes wins.
