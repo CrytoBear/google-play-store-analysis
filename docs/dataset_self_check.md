@@ -7,7 +7,7 @@
 | Group name | Play Store Analysts |
 | Team leader | Hilmi Haikal bin Hasan |
 | Members | Hilmi Haikal bin Hasan, Noor Fatin Aqilah binti Amat Roslan, Syed Fikri Syaddad bin Syed Izwan Shariman |
-| Date completed | (date) |
+| Date completed | 30/12/2026 |
 
 ## Dataset details
 | Item | Entry |
@@ -64,6 +64,6 @@ We confirm that the dataset is publicly available on Kaggle, that we will follow
 
 | Member | Typed name | Date |
 |---|---|---|
-| 1 | Hilmi Haikal bin Hasan | 3/1/2027 |
-| 2 | Noor Fatin Aqilah binti Amat Roslan | 3/1/2027 |
-| 3 | Syed Fikri Syaddad bin Syed Izwan Shariman | 3/1/2027 |
+| 1 | Hilmi Haikal bin Hasan | 30/12/2026 |
+| 2 | Noor Fatin Aqilah binti Amat Roslan | 30/12/2026 |
+| 3 | Syed Fikri Syaddad bin Syed Izwan Shariman | 30/12/2026 |
