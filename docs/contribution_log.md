@@ -15,3 +15,4 @@
 | Hilmi Haikal bin Hasan | 30 December 2026 | Completed the Q1 answer | `2471023` Complete Q1 answer | Done |
 | Hilmi Haikal bin Hasan | 30 December 2026 | Updated the Team Charter | `26506f3` Fix the Team Charter | Done |
 | Hilmi Haikal bin Hasan | 30 December 2026 | Updated the Dataset Self-Check | `bf291a1` updated dataset self checked | Done |
+| Noor Fatin Aqilah binti Amat Roslan | 30 December 2026 | Q2 free vs paid ratings in notebook 03: Figures 4 and 5, Mann-Whitney test and answer | `081d142` Add free vs paid comparison (Q2) | Done |
