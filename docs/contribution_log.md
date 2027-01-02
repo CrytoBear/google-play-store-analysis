@@ -17,3 +17,4 @@
 | Hilmi Haikal bin Hasan | 30 December 2026 | Updated the Dataset Self-Check | `bf291a1` updated dataset self checked | Done |
 | Noor Fatin Aqilah binti Amat Roslan | 30 December 2026 | Q2 free vs paid ratings in notebook 03: Figures 4 and 5, Mann-Whitney test and answer | `081d142` Add free vs paid comparison (Q2) | Done |
 | Noor Fatin Aqilah binti Amat Roslan | 30 December 2026 | Row 2 (Q2) in notebook 04 | `12e9d73` Add Q2 analysis and recommendation | Done |
+| Syed Fikri Syaddad bin Syed Izwan Shariman | 30 December 2026 | Completed the Q3 answer and notebook 04 | `8b91d0a` Complete Q3 answer and recommendations | Done |
